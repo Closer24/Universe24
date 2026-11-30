@@ -16,7 +16,7 @@ from universe24.algebra.group_2o import group
 from universe24.core import Engine, State
 from universe24.core.symmetry import act, require_equivariant
 from universe24.model import (MODEL_ID, coupling_tensor, frames, decode_occupation,
-                              edge_quartets, edge_gate, sector_map,
+                              edge_quartets, edge_gate, occupation_step, sector_map,
                               make_model_bundle, prepare_occupation)
 from universe24.runtime import main
 from universe24.system.bundle import load_bundle
@@ -138,6 +138,22 @@ class UnifiedModelContractTests(unittest.TestCase):
                     value *= 1 + values[factor.gear, factor.offset]
                 actual += value
             self.assertEqual(actual, expected, bits)
+
+    def test_vectorized_occupation_step_matches_engine(self):
+        rng = np.random.default_rng(4510)
+        L = 5
+        bits = rng.integers(0, 2, (48, L**3))
+        state = prepare_occupation(L=L, occupation=bits)
+        for _ in range(4):
+            after = self.engine.step(state)
+            stepped = occupation_step(bits, L)
+            np.testing.assert_array_equal(after.b - 1, stepped)
+            np.testing.assert_array_equal(occupation_step(stepped, L, inverse=True), bits)
+            self.assertEqual(int(stepped.sum()), int(bits.sum()))
+            bits, state = stepped, after
+        self.assertEqual(tuple(edge_quartets(5)), independent_quartets(5))
+        with self.assertRaises(ValueError):
+            occupation_step(np.full((48, L**3), 2), L)
 
     def test_arbitrary_spatial_occupation_is_positive_conservative_and_reversible(self):
         rng = np.random.default_rng(4502)
