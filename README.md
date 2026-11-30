@@ -50,6 +50,12 @@ its outward motion is exactly free transport. A spreading picture alone is
 therefore insufficient evidence of adaptive distribution. Neither preparation
 is a demonstrated cosmological Big Bang.
 
+For measurements on large lattices, `universe24.model.occupation_step(bits, L)`
+applies the same Boolean-sector map to a `(48, L**3)` array of 0/1 integers
+with vectorized NumPy indexing (`inverse=True` steps back). It is a passive
+oracle for analysis, not a second law and never an Engine input; tests check
+it against the Engine.
+
 ## Gears, capacity and exact conservation
 
 Every channel retains `(a,b,r)` and follows the same update:
