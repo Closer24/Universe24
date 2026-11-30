@@ -60,45 +60,73 @@ def decode_occupation(values, L):
 
 
 @lru_cache(maxsize=4, typed=True)
+def quartet_index(L):
+    """Edge quartets as read-only (channel, node) index arrays of shape (12*L**3, 4).
+
+    Same quartets and order as ``edge_quartets``: each quartet is generated
+    from its member with the smallest channel*N+node key.
+    """
+    _size(L)
+    N = L**3
+    xyz = np.indices((L,L,L)).reshape(3,-1)
+    site = np.arange(N)
+    channels, nodes = [], []
+    for g in range(48):
+        neighbor = np.ravel_multi_index(tuple((xyz+np.asarray(FRAMES[g])[:,None])%L), (L,L,L))
+        quad_nodes = np.stack([site, neighbor, site, neighbor], axis=1)
+        quad_channels = np.array([TAB[g][p] for p in EDGE_POWERS])
+        first = g*N+site == (quad_channels*N+quad_nodes).min(axis=1)
+        channels.append(np.broadcast_to(quad_channels, (int(first.sum()), 4)))
+        nodes.append(quad_nodes[first])
+    channels, nodes = np.concatenate(channels), np.concatenate(nodes)
+    if not np.array_equal(np.bincount((channels*N+nodes).ravel(), minlength=48*N), np.ones(48*N, dtype=np.intp)):
+        raise AssertionError('edge quartets must partition all channels')
+    channels.setflags(write=False)
+    nodes.setflags(write=False)
+    return channels, nodes
+
+
+@lru_cache(maxsize=4, typed=True)
 def edge_quartets(L):
     """Partition all channels into four-slot neighborhoods on physical edges.
 
     Slots 0,2 lie at one endpoint and 1,3 at its neighbor. Both endpoint
     views identify the same quartet; no dynamic state lives in this table.
     """
-    _size(L)
-    seen, quartets = set(), []
-    for g in range(48):
-        for site in range(L**3):
-            if (g, site) in seen:
-                continue
-            xyz = np.unravel_index(site, (L,L,L))
-            neighbor = int(np.ravel_multi_index(tuple((xyz[k]+FRAMES[g][k])%L for k in range(3)), (L,L,L)))
-            quartet = tuple((TAB[g][p], site if j%2==0 else neighbor) for j,p in enumerate(EDGE_POWERS))
-            seen.update(quartet)
-            quartets.append(quartet)
-    assert len(seen) == 48*L**3
-    return tuple(quartets)
+    channels, nodes = quartet_index(L)
+    return tuple(tuple(zip(c, n)) for c, n in zip(channels.tolist(), nodes.tolist()))
 
 
 def edge_stage(bits, L, inverse=False):
     """Independent finite-gate oracle; the Engine uses only its fixed tensor."""
+    channels, nodes = quartet_index(L)
+    words = bits[channels, nodes]
     out = bits.copy()
-    for quartet in edge_quartets(L):
-        word = tuple(int(bits[g,node]) for g,node in quartet)
-        for (g,node),value in zip(quartet,edge_gate(word,inverse)):
-            out[g,node] = value
+    # Same words as edge_gate: three occupied slots hold, every other word rotates.
+    out[channels, nodes] = np.where((words.sum(axis=1) == 3)[:, None], words,
+                                    np.roll(words, -1 if inverse else 1, axis=1))
     return out
 
 
-def sector_map(values,L,*,inverse=False):
-    x = decode_occupation(values,L)
+def occupation_step(bits, L, *, inverse=False):
+    """One update of the Boolean sector on a (48, L**3) array of 0/1 integers.
+
+    Vectorized form of ``sector_map`` without the per-value exact-integer
+    checks, for measurements on large lattices. It is a passive oracle: it
+    never feeds an Engine run, and tests compare it with the Engine.
+    """
+    _size(L)
+    bits = np.asarray(bits)
+    if bits.shape != (48, L**3) or bits.dtype.kind not in 'iu' or np.any((bits != 0) & (bits != 1)):
+        raise ValueError(f'occupation must be a (48, {L**3}) integer array of 0/1')
     if inverse:
-        x = x[[TAB[g][G.inverses[ONSITE]] for g in range(48)]]
-        out = edge_stage(x,L,True)
-    else:
-        out = edge_stage(x,L)[[TAB[g][ONSITE] for g in range(48)]]
-    return out+1
+        return edge_stage(bits[[TAB[g][G.inverses[ONSITE]] for g in range(48)]], L, True)
+    return edge_stage(bits, L)[[TAB[g][ONSITE] for g in range(48)]]
+
+
+def sector_map(values,L,*,inverse=False):
+    x = decode_occupation(values,L).astype(np.int64)
+    return occupation_step(x,L,inverse=inverse)+1
 
 
 @lru_cache(maxsize=1)
