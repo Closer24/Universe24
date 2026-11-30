@@ -13,7 +13,7 @@ results from a different law cannot be combined as one physical universe.
 | Transfer between faces | Fixed onsite turning after the edge stage |
 | Positive reversible evolution | Proved for arbitrary complete Boolean occupation with the declared inverse history and positive carries |
 | Conserved local account | Scalar Q and exact signed edge-current continuity |
-| Global computational load balancing | No guarantee; matched finite controls include improvements and failures |
+| Global computational load balancing | No measurable effect: 1,000-case samples split about evenly; see [LARGE_LATTICE_MEASUREMENTS.md](LARGE_LATTICE_MEASUREMENTS.md) |
 | Vacuum propagation | One graph edge per update, with a repeating three-axis path |
 | Maxwell light, Lorentz invariance and physical momentum | Unestablished; the natural coarse momentum proxy fails at a capacity collision |
 | Evolving common geometric length/metric | Unestablished; local holding is not a measured geometric edge length |

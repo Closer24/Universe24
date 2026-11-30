@@ -150,7 +150,9 @@ All cases are retained, including the unfavorable outcomes. The second
 comparison uses fixed seeds 9200..9215. These samples establish some finite
 improvements and failures, not an improved global load-balancing theorem.
 Concentration can increase again, and the finite closed reversible sector
-recurs. Failure cases must remain visible in measurements.
+recurs. Failure cases must remain visible in measurements. Over 1,000 cases
+each, both procedures split about evenly; see
+[LARGE_LATTICE_MEASUREMENTS.md](LARGE_LATTICE_MEASUREMENTS.md).
 
 For the sparse comparison, initialize NumPy `default_rng(73613)`, consume four
 `integers(0,2,(48,125))` draws used by the continuity checks, then draw sixteen

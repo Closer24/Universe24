@@ -111,6 +111,13 @@ onsite turning expose the limits:
 | 16 sparse side-3 cubes, size 7, update 8 | 13 | 3 |
 | 16 denser side-2 cubes, size 5, integrated updates 1..30 | 5 | 11 |
 
+Both splits are sampling noise. Over 1,000 cases each, the same procedures give
+lower concentration in 506 and 462 cases, consistent with one half, and no
+tested box size, density or patch size differs clearly. In a 64-cube a dense
+cloud stops activating the gate within about 12 updates. It then moves
+ballistically along the eight body diagonals, with no diffusion and no
+isotropy. See [LARGE_LATTICE_MEASUREMENTS.md](docs/LARGE_LATTICE_MEASUREMENTS.md).
+
 The detailed domains and equations are in [MODEL.md](docs/MODEL.md).
 [LOAD_DISTRIBUTION.md](docs/LOAD_DISTRIBUTION.md) compares the construction with
 backpressure, conservative computation, Regge calculus and Jacobson's work.

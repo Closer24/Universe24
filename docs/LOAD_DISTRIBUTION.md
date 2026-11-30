@@ -68,7 +68,10 @@ sample on a 5-cube, compared over the entire update window 1..30, had lower
 time-summed concentration in only 5 cases and higher in 11. The global
 improvement claim fails for that second sample; neither the initial states nor
 the measurement time may be selected after seeing favorable outcomes. Exact
-preparation domains are listed in [MODEL.md](MODEL.md).
+preparation domains are listed in [MODEL.md](MODEL.md). With 1,000 cases each,
+both samples split about evenly, so neither the 13 of 16 nor the 5 of 16 result
+is a systematic effect; see
+[LARGE_LATTICE_MEASUREMENTS.md](LARGE_LATTICE_MEASUREMENTS.md).
 
 A full 48-channel single-node burst never activates the three-occupation gate:
 its central-pair symmetry is preserved and every quartet occupancy remains
