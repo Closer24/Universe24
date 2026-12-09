@@ -157,3 +157,12 @@ Primary background:
 - [Carlos Barceló, Stefano Liberati, Sebastiano Sonego and Matt Visser, Causal structure of acoustic spacetimes](https://arxiv.org/abs/gr-qc/0408022).
 
 These sources define comparison targets, not endorsements of this model.
+
+## Candidate geometry versus established physics
+
+[GEOMETRY.md](GEOMETRY.md) distinguishes fixed logical adjacency from a dynamic
+state-derived displacement geometry. Its research coupling is an exact
+integer polynomial extension, inactive on the current Boolean sector. Neither
+the passive Gram readout nor the transverse-sensitive interaction establishes
+a common physical metric, Maxwell light, or isotropy for the built-in law.
+The physical acceptance gate above remains unchanged.

@@ -162,3 +162,11 @@ current tree; their sources remain in [Git history at
 The previous independent-face clock law remains in [revision
 2659ad8](https://github.com/Closer24/Universe24/tree/2659ad887f874eb67e15c57e5ebf8dead8c12f95).
 Its E/B and residence-time results do not transfer to this replacement law.
+
+## Topology versus candidate dynamical geometry
+
+The six-port cube is a logical address graph, not a measured spatial metric.
+[GEOMETRY.md](docs/GEOMETRY.md) describes a state-derived embedding with dynamic
+shared bond lengths and angles and an explicit cubic geometry-sensitive research
+coupling. It preserves the original Boolean sector and does not establish optical
+isotropy. The default law, 48-channel budget and exact Engine remain unchanged.

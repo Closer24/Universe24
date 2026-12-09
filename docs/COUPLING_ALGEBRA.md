@@ -110,3 +110,13 @@ requires a nonzero quotient and a changed complete triple. A signed incoming
 contribution can change the total u and hence the click; it is not itself a
 click class. (+,-,+) and (C0,C1,C2) are different objects. No group-theoretic
 particle or detector interpretation follows from this arithmetic identity.
+
+## Geometry-sensitive polynomial research coupling
+
+See [GEOMETRY.md](GEOMETRY.md) for the integer displacement moment, reciprocal
+bond vectors, Gram data and first-order transverse-sensitive edge flux. The
+compiler in algebra/geometric_coupling.py uses the same 48-channel action,
+strict one-edge support and cubic degree bound. The fixed port permutations
+above remain logical routing labels, not measured angles. The new flux
+vanishes in the proved Boolean sector; it is not an inverse-Gram implementation
+or a proof of isotropic propagation.

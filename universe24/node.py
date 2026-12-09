@@ -181,6 +181,12 @@ class NodeView:
         return self.state.lattice.coords(self.index)
 
     @property
+    def geometry(self):
+        """Passive candidate length/angle geometry derived from this snapshot."""
+        from .geometry import GeometryView
+        return GeometryView(self.state, self.index)
+
+    @property
     def faces(self):
         return tuple(self.face(direction) for direction in range(6))
 
