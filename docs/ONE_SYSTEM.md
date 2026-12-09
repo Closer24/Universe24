@@ -108,3 +108,21 @@ re-running `wave_checks` reproduces the composite diagnostics. The physical
 acceptance gate remains unresolved for this
 candidate. The built-in Boolean Q, its positivity proof and negative controls
 continue to apply to their original fixed tensor.
+
+## Finite automata and group certificates
+
+The [finite automata audit](AUTOMATA_FINITE_GROUPS.md) compiles and checks
+the complete class of conservative cyclic four-slot gates before execution.
+It introduces no run-time gate interpreter, clock, state projection or
+additional model selector. Its built-in specification compiles to exactly
+the existing tensor. `system.automata_checks` uses ordinary sealed bundles
+and the same executor for three explicitly separate mechanical controls.
+Their tensor hashes prevent pooling those controls into one claimed law.
+
+The bounded-domain induction requires both prepared value banks; it does
+not apply to arbitrary integer seeds. All retained values, including the
+carry bank, are measured. Static A5 permutations and exact angular coordinate
+pairs belong to the proof audit and never become node state. Any future
+use as retained coordinates must count both members of each pair. The
+mandatory regular 2O action, six ports and physical acceptance gate remain
+unchanged.

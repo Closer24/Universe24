@@ -1,5 +1,14 @@
 # Reference coupling: group action, cube and signs
 
+[AUTOMATA_FINITE_GROUPS.md](AUTOMATA_FINITE_GROUPS.md) supplies the exact
+finite-simple-group comparison. The current 48-row action is regular 2O,
+with a two-element center and 24 physical cube rotations. Its commuting
+row permutations are exactly the 48 right multiplications. A5 therefore
+cannot supply an additional faithful commuting permutation symmetry.
+Its faithful nontransitive actions on 48 abstract labels remain possible,
+but do not replace this declared representation. All certificates use
+integers and leave the required channel/cube action unchanged.
+
 This describes `algebra/coupling.py` and `core.tensor.reference_block`, not every
 polynomial permitted by the generic Tensor class. Padding a research model to
 48 channels does not turn it into this reference coupling.

@@ -218,3 +218,34 @@ metric candidate, full Engine source/feedback and growth tests, and an
 independent linearized Einstein/Bianchi diagnostic. Its catastrophic
 bit growth and missing kinetic stress reject physical acceptance. The
 supported Boolean law and its results are unchanged.
+
+## Integer automata and finite simple groups
+
+[AUTOMATA_FINITE_GROUPS.md](docs/AUTOMATA_FINITE_GROUPS.md) gives a proof in
+words and exact integer certificates for the next design question. The
+current conservative cyclic four-slot architecture admits exactly 128
+reversible gates. On the entire central-paired sector, 64 hold and 64 give
+the same free crossing as before. Only 4 complete tensors pass the full
+positive-sign polynomial-gradient reciprocity test; all 4 are linear.
+Changing only that gate therefore cannot supply the requested nonlinear
+reciprocal repair and an isotropic paired point source.
+
+The finite-simple-group audit checks A5 and a 12-direction icosahedral angular
+reference with integer arithmetic. All 56 moment tests through degree 5
+pass; degree 6 retains anisotropy. A5 can act on 48 abstract labels, but
+cannot replace the required transitive 48-row action or act faithfully on
+the six cube ports while preserving their opposite pairs. This is an exact
+angular benchmark and a representation check, not an added physical metric.
+
+```bash
+python -m universe24.system.automata_checks --out runs/automata-checks --steps 32
+python -m unittest universe24.tests.test_finite_gate universe24.tests.test_finite_group_audit -v
+```
+
+The full Engine audit seals and replays three mechanical controls. In their
+proved preparation domain, value banks stay in 1 and 2, carries stay in
+1 through 5, and all 144 retained integers need at most 3 magnitude bits.
+The invariant-domain proof covers arbitrary run length; the finite runs
+check the implementation and retain the freely crossing and nonspreading
+negative controls. The unstable intrinsic-metric candidate remains rejected,
+and no Einstein or optical acceptance criterion is relaxed.

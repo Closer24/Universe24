@@ -57,3 +57,12 @@ coordinate displacement; require the same calibrated spacetime metric and
 full stress-energy tensor, Bianchi and constraint compatibility, stable
 reciprocal source evolution, and Einstein residual refinement. Retain the
 kinetic-source and bit-growth counterexamples in EINSTEIN_COMPATIBILITY.md.
+
+Finite-automata and group audits are scoped proof tools, not extra built-in
+laws. Preserve the complete 128-gate classification, its 64 holding / 64
+crossing paired-sector obstruction, and the integer reciprocal-force check
+that admits only 4 linear gates in that architecture. Boundedness requires
+the complete inverse-history preparation and includes carries. A finite
+group's angular moment identities are not a propagation theorem. Distinguish
+abstract A5 actions from the mandated 48-row regular action and the six
+opposite-paired ports; retain the sixth-order icosahedral counterexample.

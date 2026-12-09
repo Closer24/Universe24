@@ -1,5 +1,14 @@
 # The single reversible load-scattering coupling
 
+The [integer automata and finite-group audit](AUTOMATA_FINITE_GROUPS.md)
+now classifies all conservative cyclic replacements of this four-slot edge
+gate. There are exactly 128, and none changes the paired point source into
+an isotropically scattering signal: each either holds that whole sector or
+gives unconditional crossing. The complete positive-sign reciprocal-force
+test admits only 4 linear members. These are limits of this specific
+architecture, not a no-go theorem for every counted automaton. The built-in
+coupling below remains exactly the same tensor.
+
 `universe24/model.py` defines one fixed tensor with 48 live Boolean occupation
 channels per node. The channels are grouped into six directional face views,
 eight per face. The model transports, blocks and turns occupation without

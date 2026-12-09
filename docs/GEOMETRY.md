@@ -1,5 +1,14 @@
 # Topology and dynamical geometry (research, not physical acceptance)
 
+The [finite-group audit](AUTOMATA_FINITE_GROUPS.md) now compares the six
+cube-face directions with an exact 12-direction icosahedral reference.
+The latter passes angular moments through degree 5, with a retained
+degree-6 failure, using integer arithmetic. This static comparison does not
+add neighbors, move node state, or supply a dynamical metric. The obstruction
+to a faithful A5 action on the current ports concerns their declared logical
+opposite-pair relation, even when a candidate physical geometry assigns
+changing lengths or non-right angles to those links.
+
 ## Separate adjacency from geometry
 
 The periodic logical cube is an address space, not a calibrated physical cube.

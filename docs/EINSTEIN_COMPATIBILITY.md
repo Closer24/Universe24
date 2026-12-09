@@ -97,8 +97,9 @@ have C=I. The fixed law produces nonzero mixed metric entries and changing
 shared lengths for both, and changing initial C at fixed odd field changes
 its next odd field. Rewind is tested on all three banks.
 
-The independent exact polynomial calculation predicts these maximum a,b
-bit widths, also asserted in the Engine regression:
+The actual complete Engine reproduces these maximum a,b bit widths, with
+an independent exact polynomial comparison at every tested step and a
+complete three-step rewind:
 
 | tick | localized acoustic preparation | homogeneous gapped preparation |
 |---|---:|---:|
@@ -165,6 +166,22 @@ Run the new exact regression:
 Then use the repository's full unittest discovery and system replay smoke.
 The supported Boolean law remains unchanged. The research tensor is
 explicitly rejected as a stable Einstein candidate by its growth control.
+
+## Integer automata and finite simple groups
+
+The next [exhaustive integer audit](AUTOMATA_FINITE_GROUPS.md) proves that
+the finite-permutation embedding bounds all retained banks in its prepared
+Boolean sector. It also classifies all 128 conservative cyclic four-slot
+gates: their paired sources either hold or cross freely, and only 4 linear
+complete tensors pass polynomial-gradient reciprocity. These facts delimit
+that proposed repair without changing the instability above.
+
+A separate exact A5 audit verifies the stronger angular moments of 12
+icosahedral directions and their degree-6 failure, together with precise
+obstructions to substituting A5 for the current port and channel actions.
+It is a static benchmark, not a new Einstein solution or an Engine-derived
+isotropic light field. The common metric, source, constraint and refinement
+requirements in this document remain necessary.
 
 References:
 - David Tong, [The Einstein equations](https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S4.html), including the variational source and Bianchi compatibility.
