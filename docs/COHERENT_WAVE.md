@@ -84,6 +84,14 @@ on each component is tetrahedral; its real three-dimensional action is
 irreducible, so the quadratic acoustic dispersion is isotropic. The
 acoustic eigenvalue has expansion mu(k)=1-|k|^2/12+O(|k|^4) (one can obtain
 it by second-order perturbation of the four-vertex tetrahedral matrix).
+Explicitly at k=0 the four-row matrix has diagonal zero and off-diagonal
+1/3. Its normalized constant eigenvector f has entries 1/2, eigenvalue 1,
+and its orthogonal complement has eigenvalue -1/3. For k=t q, the first
+perturbation H' f has entries i times the corresponding tetrahedral body
+diagonal dotted with q, divided by 6. Their sum is zero and their squared
+norm is |q|^2/9. The expectation of H'' is -|q|^2/3 because the three ports
+of each triangle are orthogonal axes. The t^2 coefficient is therefore
+-|q|^2/6+(3/4)|q|^2/9=-|q|^2/12. Reciprocity gives an even eigenvalue.
 Since cos(2 omega)=(1+2 mu)/3, omega=|k|/6+O(|k|^3).
 The finite displacement of each node is at most 1/48 and cannot change
 the leading long-distance speed. Higher-order anisotropy remains.
@@ -110,7 +118,10 @@ No claim of full angular energy isotropy or of a general dynamic metric.
 
     python -m unittest universe24.tests.test_coherent_wave -v
 
-Report all unfavorable controls and integer bit growth; the preparation
+The independent integer recurrence calculation for L=4, H=6 gives peak
+|a,b|=1459 (11 bits, from initial 730, 10 bits), now asserted in the Engine
+regression as well. Carries are in 0..5. Report all unfavorable controls
+and integer bit growth; the preparation
 uses 3^H, hence grows the initial amplitude bit budget linearly in H.
 This is a finite-horizon exactness construction, not a physical mechanism
 for unbounded amplification. No proof of bounded bit growth for arbitrary

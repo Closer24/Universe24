@@ -28,6 +28,7 @@ class CoherentWaveContract(unittest.TestCase):
         s,z=seed,control
         old=s.a-z.a
         x=s.b-z.b
+        peak=max(seed.max_abs(),control.max_abs())
         previous_odd=None
         odd=None
         self.assertEqual(self.tensor.G,48)
@@ -44,6 +45,7 @@ class CoherentWaveContract(unittest.TestCase):
             expected=numerator//3-old
             s=self.engine.step(s)
             z=self.engine.step(z)
+            peak=max(peak,s.max_abs(),z.max_abs())
             actual=s.b-z.b
             np.testing.assert_array_equal(actual,expected)
             np.testing.assert_array_equal(actual,actual[list(C)])
@@ -63,6 +65,8 @@ class CoherentWaveContract(unittest.TestCase):
                     np.testing.assert_array_equal(actual,num//9-previous_odd)
                 previous_odd,odd=odd,actual.copy()
             old,x=x,actual
+        self.assertEqual(peak,1459)
+        self.assertEqual(peak.bit_length(),11)
         self.assertTrue(self.engine.rewind(s,steps).same_as(seed))
         self.assertTrue(self.engine.rewind(z,steps).same_as(control))
 
