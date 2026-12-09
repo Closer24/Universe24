@@ -1,5 +1,14 @@
 # Reference coupling: group action, cube and signs
 
+[AUTOMATA_FINITE_GROUPS.md](AUTOMATA_FINITE_GROUPS.md) supplies the exact
+finite-simple-group comparison. The current 48-row action is regular 2O,
+with a two-element center and 24 physical cube rotations. Its commuting
+row permutations are exactly the 48 right multiplications. A5 therefore
+cannot supply an additional faithful commuting permutation symmetry.
+Its faithful nontransitive actions on 48 abstract labels remain possible,
+but do not replace this declared representation. All certificates use
+integers and leave the required channel/cube action unchanged.
+
 This describes `algebra/coupling.py` and `core.tensor.reference_block`, not every
 polynomial permitted by the generic Tensor class. Padding a research model to
 48 channels does not turn it into this reference coupling.
@@ -110,3 +119,19 @@ requires a nonzero quotient and a changed complete triple. A signed incoming
 contribution can change the total u and hence the click; it is not itself a
 click class. (+,-,+) and (C0,C1,C2) are different objects. No group-theoretic
 particle or detector interpretation follows from this arithmetic identity.
+
+## Geometry-sensitive polynomial research coupling
+
+See [GEOMETRY.md](GEOMETRY.md) for the integer displacement moment, reciprocal
+bond vectors, Gram data and first-order transverse-sensitive edge flux. The
+compiler in algebra/geometric_coupling.py uses the same 48-channel action,
+strict one-edge support and cubic degree bound. The fixed port permutations
+above remain logical routing labels, not measured angles. The new flux
+vanishes in the proved Boolean sector; it is not an inverse-Gram implementation
+or a proof of isotropic propagation.
+
+The [intrinsic metric control](EINSTEIN_COMPATIBILITY.md) differentiates a
+translation-invariant quartic potential to produce an integer cubic tensor
+with one-edge support and exact 2O covariance. The existing reciprocity
+checker audits all force coefficients; this does not imply stable time
+integration or the Einstein-Hilbert action.

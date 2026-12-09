@@ -69,3 +69,60 @@ tracked outputs are absent from the current tree; the README pins their Git
 history. Engine tests and the independent scalar oracle remain active. Run
 full unittest discovery and `python -m universe24.system.checks` after
 structural changes, and review the final diff before publishing.
+
+## Logical topology and physical geometry
+
+The six ports are logical reciprocal adjacencies, not calibrated physical
+angles or lengths. The candidate embedding in [GEOMETRY.md](GEOMETRY.md)
+derives bond vectors and Gram data from counted state with no new bank.
+Only a fixed admitted integer tensor may couple geometry back into the
+same Engine. The candidate correction leaves the entire Boolean map
+unchanged. The full Engine angular-moment counterexample in that document
+is mandatory evidence against an isotropy claim for this sector; exact 2O
+covariance and replay alone do not pass the physical gate. A new optical
+claim must establish directional propagation and refinement in the same
+law, not import a result from a separate wave solver.
+
+## Coherent-wave evidence through the same execution path
+
+The explicit replacement tensor in [COHERENT_WAVE.md](COHERENT_WAVE.md)
+uses signed pair sums and counted pair differences. It is submitted through
+ordinary generic schema-3 bundles. Every row has exhaustive ownership and
+purpose metadata, and every bundle receives the same 48-channel, locality,
+integer and exact 2O checks. `system.wave_checks` exercises four such inputs
+with one tensor through `run_bundle`, then reads their verified saved states.
+It does not register another built-in model or advance a reduced solver.
+
+The reduced-wave energy uses two saved odd samples, including the initial
+a bank when needed. Those samples are observer inputs and never influence
+execution. Its exact conservation claim specifies the matched-carry horizon.
+General integer amplitudes retain their carries and satisfy a quantitative
+approximation bound instead. [WAVE_PRECISION.md](WAVE_PRECISION.md) also
+bounds the complete state magnitude in the declared invariant marker sector.
+It includes the reference background and all three retained banks.
+
+The audit retains sharp-source anisotropy and absent signal backreaction.
+Its tensor and diagnostic-source hashes record the definitions used for
+each report. Ordinary `verify --run` checks the saved Engine execution;
+re-running `wave_checks` reproduces the composite diagnostics. The physical
+acceptance gate remains unresolved for this
+candidate. The built-in Boolean Q, its positivity proof and negative controls
+continue to apply to their original fixed tensor.
+
+## Finite automata and group certificates
+
+The [finite automata audit](AUTOMATA_FINITE_GROUPS.md) compiles and checks
+the complete class of conservative cyclic four-slot gates before execution.
+It introduces no run-time gate interpreter, clock, state projection or
+additional model selector. Its built-in specification compiles to exactly
+the existing tensor. `system.automata_checks` uses ordinary sealed bundles
+and the same executor for three explicitly separate mechanical controls.
+Their tensor hashes prevent pooling those controls into one claimed law.
+
+The bounded-domain induction requires both prepared value banks; it does
+not apply to arbitrary integer seeds. All retained values, including the
+carry bank, are measured. Static A5 permutations and exact angular coordinate
+pairs belong to the proof audit and never become node state. Any future
+use as retained coordinates must count both members of each pair. The
+mandatory regular 2O action, six ports and physical acceptance gate remain
+unchanged.

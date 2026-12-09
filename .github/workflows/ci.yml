@@ -39,6 +39,22 @@ jobs:
             echo 'Unexpected physical acceptance without independent evidence'
             exit 1
           fi
+      - name: Coherent wave through complete sealed runs and exact replay
+        run: |
+          python -m universe24.system.wave_checks --out runs/wave-checks --size 8 --steps 3
+          python -m universe24 verify --run runs/wave-checks/moving_signal
+          if python -m universe24 verify --run runs/wave-checks/moving_signal --require-physics; then
+            echo 'Unexpected physical acceptance for a candidate with unresolved metric tests'
+            exit 1
+          fi
+      - name: Integer automata bounds and paired-source obstructions
+        run: |
+          python -m universe24.system.automata_checks --out runs/automata-checks --steps 32
+          python -m universe24 verify --run runs/automata-checks/dense_builtin
+          if python -m universe24 verify --run runs/automata-checks/dense_builtin --require-physics; then
+            echo 'Unexpected physical acceptance from a finite automata certificate'
+            exit 1
+          fi
       - name: Test evidence
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

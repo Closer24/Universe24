@@ -157,3 +157,95 @@ Primary background:
 - [Carlos Barceló, Stefano Liberati, Sebastiano Sonego and Matt Visser, Causal structure of acoustic spacetimes](https://arxiv.org/abs/gr-qc/0408022).
 
 These sources define comparison targets, not endorsements of this model.
+
+## Candidate geometry versus established physics
+
+[GEOMETRY.md](GEOMETRY.md) distinguishes fixed logical adjacency from a dynamic
+state-derived displacement geometry. Its research coupling is an exact
+integer polynomial extension, inactive on the current Boolean sector. Neither
+the passive Gram readout nor the transverse-sensitive interaction establishes
+a common physical metric, Maxwell light, or isotropy for the built-in law.
+The physical acceptance gate above remains unchanged.
+
+### Full Engine angular obstruction
+
+The symmetric 48-slot point source is a free-transport control in the
+proved sector. Under the geometry-sensitive extension that sector has
+identical complete trajectories. Its eight diagonal rays at steps 3 and 6
+have exact fourth angular moment A4=-4/15 in the candidate physical
+coordinates, whereas a uniform sphere has A4=0. This is a counterexample
+to optical isotropy for the current sector, not a no-go theorem for all
+six-neighbor laws. The occupancy weight is not calibrated optical energy.
+The analytic proof and full Engine test are specified in
+[GEOMETRY.md](GEOMETRY.md). No physical acceptance criteria have been relaxed.
+
+The [coherent-wave replacement candidate](COHERENT_WAVE.md) demonstrates
+an analytic long-wavelength scalar dispersion limit on a special alternating
+geometry, using a different fixed tensor with the same Engine. Its claim
+ledger is explicit below. The built-in Boolean occupation map and acceptance
+criteria above continue to have their own evidence.
+
+| Coherent candidate requirement | Result and domain |
+| --- | --- |
+| Fixed six neighbors, 48 total rows, 144 integers | Enforced by the ordinary schema-3/Engine contract |
+| Integer cubic, one-edge support and exact 2O | Complete coefficient certificate, with a general-input formula regression |
+| Complete execution and exact inverse | Four ordinary sealed runs, full replay, rewind and canonical clicks |
+| Changing lengths and angles | Exact reciprocal bond readout changes on the alternating-marker orbit |
+| Geometry affects signal | Moving/flat causal control passes in the actual Engine |
+| Leading isotropic wave | Acoustic phase and group speed tend to 1/6, with quadratic directional error |
+| Conserved positive wave account | Proved for exact differential odd samples with matched carries through the declared horizon |
+| Arbitrary integer signal amplitude | Explicit RMS carry-error bound grows quadratically in time |
+| Complete state magnitude | At most quadratic in time in the invariant marker sector, including background and carries |
+| Precision cost | Polynomial amplitude suffices for finite-horizon normalized error, with the source norm stated |
+| Sharp-source angular isotropy | Fails, conserved-density fourth moment is 266/865 at tick 3 of the compact audit |
+| General length/angle metric coupling | Unresolved, marker orientation can change geometry without changing the signal |
+| Signal backreaction on geometry | Absent in this candidate |
+| Maxwell fields, shared matter metric and gravitational dynamics | Unestablished |
+
+The [precision proof](WAVE_PRECISION.md) distinguishes exact replay from
+approximate wave fidelity. Its O(log(1+t)) bit-growth corollary fixes the
+finite lattice, initial arrays and marker sector. It is not a universal
+bounded-integer claim for arbitrary states of the cubic tensor. Likewise,
+the acoustic limit requires smooth acoustic-band preparation, whereas a
+single-node impulse excites finite-wavelength and other-band modes.
+
+The full audit exposes both the positive reduced-wave density and the
+separate amplitude-squared proxy. Angular denominators omit the central
+node, which has no ray direction. Radius includes its weight. No-wrap
+windows include the faster flat control. The scalar gate can distinguish
+identical physical bonds outside its special domain, so it is not yet an
+operational common metric. Adding the naive reciprocal cubic force destroys
+the current marker orbit and lacks a stability proof. These unresolved
+items keep `verify --require-physics` from accepting the candidate.
+
+## Reciprocal intrinsic-metric research control
+
+[Einstein compatibility](EINSTEIN_COMPATIBILITY.md) proves why the autonomous
+marker decoder cannot support nonzero additional stress and why a smooth
+Euclidean displacement is not intrinsic spatial curvature. A reciprocal
+intrinsic co-metric tensor supplies two-way causal feedback, but grows from
+2 to 72 or 84 magnitude bits in three ticks in the independent controls
+encoded in the Engine tests. It does not establish stable matter, light,
+calibrated spacetime or the Einstein equations. A passive linearized
+Einstein diagnostic supplies gauge, Bianchi, TT reference and stress
+checks; those reference solutions are not generated by the candidate.
+
+## Finite-state boundedness and finite simple groups
+
+[AUTOMATA_FINITE_GROUPS.md](AUTOMATA_FINITE_GROUPS.md) closes the finite
+four-slot gate-replacement question by exhaustive integer classification.
+All 128 conservative cyclic gates admit a bounded prepared Boolean sector;
+only 4 linear complete tensors also pass polynomial-gradient reciprocity.
+Their 64 holding and 64 freely crossing paired-sector behaviors do not
+repair the symmetric point-source isotropy failure. This does not assert
+that every possible six-neighbor, 48-channel law has the same obstruction.
+
+The A5 angular certificate compares 12 icosahedral directions with the six
+cube-face directions. It proves the former's moment identities through
+degree 5 and keeps the nonzero degree-6 residual. The certificate uses
+integer coordinate pairs and denominator-cleared comparisons. It is a
+static reference, not an Engine trajectory or a proof that the current
+couplings acquire icosahedral symmetry. A5's abstract six- and 48-label
+actions must not be confused with the mandated cube-port and regular
+channel actions. None supplies calibrated matter stress, a common
+spacetime metric or Einstein residual convergence.

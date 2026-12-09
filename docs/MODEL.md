@@ -1,5 +1,14 @@
 # The single reversible load-scattering coupling
 
+The [integer automata and finite-group audit](AUTOMATA_FINITE_GROUPS.md)
+now classifies all conservative cyclic replacements of this four-slot edge
+gate. There are exactly 128, and none changes the paired point source into
+an isotropically scattering signal: each either holds that whole sector or
+gives unconditional crossing. The complete positive-sign reciprocal-force
+test admits only 4 linear members. These are limits of this specific
+architecture, not a no-go theorem for every counted automaton. The built-in
+coupling below remains exactly the same tensor.
+
 `universe24/model.py` defines one fixed tensor with 48 live Boolean occupation
 channels per node. The channels are grouped into six directional face views,
 eight per face. The model transports, blocks and turns occupation without
@@ -210,3 +219,18 @@ carries and emits only C0 arithmetic clicks. These records can be reconstructed
 with explicit initial calibration; they are not photon counts or quantum
 measurement probabilities. See [OBSERVATION.md](OBSERVATION.md) and
 [PHYSICS.md](PHYSICS.md) for the observation and physical boundaries.
+
+## Logical ports and candidate geometry
+
+The six offsets in the tensor are addresses, not a requirement that physical
+bonds have fixed lengths or right angles. [GEOMETRY.md](GEOMETRY.md) defines a
+candidate geometry derived from existing directional channel values. Its
+research polynomial extension vanishes on the Boolean sector described here;
+no extra retained channels and no change to this built-in law are introduced.
+
+The signed [coherent-wave candidate](COHERENT_WAVE.md) has a distinct explicit
+tensor and preparation domain. Its nonnegative reduced-wave account and
+isotropic acoustic limit belong to that domain. They do not replace the Q
+continuity proof above or identify Boolean occupation as optical energy.
+Its complete bundle audit and precision/growth proof are described in
+[COHERENT_WAVE.md](COHERENT_WAVE.md) and [WAVE_PRECISION.md](WAVE_PRECISION.md).

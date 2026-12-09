@@ -162,3 +162,90 @@ current tree; their sources remain in [Git history at
 The previous independent-face clock law remains in [revision
 2659ad8](https://github.com/Closer24/Universe24/tree/2659ad887f874eb67e15c57e5ebf8dead8c12f95).
 Its E/B and residence-time results do not transfer to this replacement law.
+
+## Topology versus candidate dynamical geometry
+
+The six-port cube is a logical address graph, not a measured spatial metric.
+[GEOMETRY.md](docs/GEOMETRY.md) describes a state-derived embedding with dynamic
+shared bond lengths and angles and an explicit cubic geometry-sensitive research
+coupling. It preserves the original Boolean sector and does not establish optical
+isotropy. The default law, 48-channel budget and exact Engine remain unchanged.
+
+The full Engine counterexample is reproducible with
+`python -m unittest universe24.tests.test_isotropy_engine -v`.
+A symmetric point source retains six axial rays at step one and eight
+diagonal rays at steps three and six, even in the candidate dynamic embedding.
+See the exact fourth-order angular diagnostic in [GEOMETRY.md](docs/GEOMETRY.md).
+The original optical acceptance gate remains blocked.
+
+## Coherent signal and a reproducible full Engine audit
+
+The explicit [coherent-wave candidate](docs/COHERENT_WAVE.md) uses the same
+48 counted channels and Engine, with central-pair sums carrying a signed
+wave and differences encoding an autonomous alternating geometry. Its fixed
+cubic tensor has an isotropic long-wavelength acoustic limit, speed 1/6,
+and a nonnegative conserved quadratic account on the exact differential
+sector. [WAVE_PRECISION.md](docs/WAVE_PRECISION.md) proves quadratic carry
+error and complete-state magnitude bounds in its invariant marker sector.
+Polynomial preparation amplitude suffices for approximate accuracy.
+
+```bash
+python -m universe24.system.wave_checks --out runs/wave-checks --size 8 --steps 3
+python -m universe24 verify --run runs/wave-checks/moving_signal
+```
+
+This audit seals four complete schema-3 inputs with one identical tensor
+and runs them through the ordinary executor, inverse, rewind and replay.
+It reports bond lengths and angles, energy, angular moments beyond second
+order, radius, phase/group dispersion and every run's integer widths.
+The L=8,H=3 moving run reaches 6 bits and conserves the reduced energy
+numerator 839,808. Its fourth angular moment is 266/865 at tick 3, so the
+sharp source still fails isotropy. Geometry affects the signal, while
+signal backreaction and a general metric coupling remain unresolved.
+
+The default `prepare-model` continues to use the proved Boolean capacity
+law. Each tensor's evidence and conservation domain are recorded separately.
+No additional installed model selector or evolution engine is introduced.
+The [file responsibility table](docs/COHERENT_WAVE.md#files-and-responsibilities)
+maps the compiler, preparation, audit, tests and explanatory documents.
+
+## Einstein compatibility and reciprocal intrinsic-metric control
+
+[Einstein compatibility](docs/EINSTEIN_COMPATIBILITY.md) derives the
+obstructions to a displacement-only metric and autonomous-marker
+backreaction. It records an explicitly reciprocal cubic intrinsic spatial
+metric candidate, full Engine source/feedback and growth tests, and an
+independent linearized Einstein/Bianchi diagnostic. Its catastrophic
+bit growth and missing kinetic stress reject physical acceptance. The
+supported Boolean law and its results are unchanged.
+
+## Integer automata and finite simple groups
+
+[AUTOMATA_FINITE_GROUPS.md](docs/AUTOMATA_FINITE_GROUPS.md) gives a proof in
+words and exact integer certificates for the next design question. The
+current conservative cyclic four-slot architecture admits exactly 128
+reversible gates. On the entire central-paired sector, 64 hold and 64 give
+the same free crossing as before. Only 4 complete tensors pass the full
+positive-sign polynomial-gradient reciprocity test; all 4 are linear.
+Changing only that gate therefore cannot supply the requested nonlinear
+reciprocal repair and an isotropic paired point source.
+
+The finite-simple-group audit checks A5 and a 12-direction icosahedral angular
+reference with integer arithmetic. All 56 moment tests through degree 5
+pass; degree 6 retains anisotropy. A5 can act on 48 abstract labels, but
+cannot replace the required transitive 48-row action or act faithfully on
+the six cube ports while preserving their opposite pairs. This is an exact
+angular benchmark and a representation check, not an added physical metric.
+
+```bash
+python -m universe24.system.automata_checks --out runs/automata-checks --steps 32
+python -m unittest universe24.tests.test_finite_gate universe24.tests.test_finite_group_audit -v
+```
+
+The full Engine audit seals and replays three mechanical controls. In their
+proved preparation domain, value banks stay in 1 and 2, carries stay in
+1 through 5, and all 144 retained integers need at most 3 magnitude bits.
+The invariant-domain proof covers arbitrary run length; the finite runs
+check the implementation and retain the freely crossing and nonspreading
+negative controls. The unstable intrinsic-metric candidate remains rejected,
+and no Einstein or optical acceptance criterion is relaxed.
