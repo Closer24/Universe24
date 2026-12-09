@@ -181,6 +181,39 @@ The analytic proof and full Engine test are specified in
 
 The [coherent-wave replacement candidate](COHERENT_WAVE.md) demonstrates
 an analytic long-wavelength scalar dispersion limit on a special alternating
-geometry, using a different fixed tensor with the same Engine. It does not
-preserve the Boolean occupation map, provide Maxwell light or backreaction,
-or change the supported law's acceptance gate.
+geometry, using a different fixed tensor with the same Engine. Its claim
+ledger is explicit below. The built-in Boolean occupation map and acceptance
+criteria above continue to have their own evidence.
+
+| Coherent candidate requirement | Result and domain |
+| --- | --- |
+| Fixed six neighbors, 48 total rows, 144 integers | Enforced by the ordinary schema-3/Engine contract |
+| Integer cubic, one-edge support and exact 2O | Complete coefficient certificate, with a general-input formula regression |
+| Complete execution and exact inverse | Four ordinary sealed runs, full replay, rewind and canonical clicks |
+| Changing lengths and angles | Exact reciprocal bond readout changes on the alternating-marker orbit |
+| Geometry affects signal | Moving/flat causal control passes in the actual Engine |
+| Leading isotropic wave | Acoustic phase and group speed tend to 1/6, with quadratic directional error |
+| Conserved positive wave account | Proved for exact differential odd samples with matched carries through the declared horizon |
+| Arbitrary integer signal amplitude | Explicit RMS carry-error bound grows quadratically in time |
+| Complete state magnitude | At most quadratic in time in the invariant marker sector, including background and carries |
+| Precision cost | Polynomial amplitude suffices for finite-horizon normalized error, with the source norm stated |
+| Sharp-source angular isotropy | Fails, conserved-density fourth moment is 266/865 at tick 3 of the compact audit |
+| General length/angle metric coupling | Unresolved, marker orientation can change geometry without changing the signal |
+| Signal backreaction on geometry | Absent in this candidate |
+| Maxwell fields, shared matter metric and gravitational dynamics | Unestablished |
+
+The [precision proof](WAVE_PRECISION.md) distinguishes exact replay from
+approximate wave fidelity. Its O(log(1+t)) bit-growth corollary fixes the
+finite lattice, initial arrays and marker sector. It is not a universal
+bounded-integer claim for arbitrary states of the cubic tensor. Likewise,
+the acoustic limit requires smooth acoustic-band preparation, whereas a
+single-node impulse excites finite-wavelength and other-band modes.
+
+The full audit exposes both the positive reduced-wave density and the
+separate amplitude-squared proxy. Angular denominators omit the central
+node, which has no ray direction. Radius includes its weight. No-wrap
+windows include the faster flat control. The scalar gate can distinguish
+identical physical bonds outside its special domain, so it is not yet an
+operational common metric. Adding the naive reciprocal cubic force destroys
+the current marker orbit and lacks a stability proof. These unresolved
+items keep `verify --require-physics` from accepting the candidate.

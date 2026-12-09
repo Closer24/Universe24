@@ -218,3 +218,10 @@ bonds have fixed lengths or right angles. [GEOMETRY.md](GEOMETRY.md) defines a
 candidate geometry derived from existing directional channel values. Its
 research polynomial extension vanishes on the Boolean sector described here;
 no extra retained channels and no change to this built-in law are introduced.
+
+The signed [coherent-wave candidate](COHERENT_WAVE.md) has a distinct explicit
+tensor and preparation domain. Its nonnegative reduced-wave account and
+isotropic acoustic limit belong to that domain. They do not replace the Q
+continuity proof above or identify Boolean occupation as optical energy.
+Its complete bundle audit and precision/growth proof are described in
+[COHERENT_WAVE.md](COHERENT_WAVE.md) and [WAVE_PRECISION.md](WAVE_PRECISION.md).

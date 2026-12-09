@@ -178,7 +178,33 @@ diagonal rays at steps three and six, even in the candidate dynamic embedding.
 See the exact fourth-order angular diagnostic in [GEOMETRY.md](docs/GEOMETRY.md).
 The original optical acceptance gate remains blocked.
 
-A contract-limited coherent signal replacement candidate is described in
-[COHERENT_WAVE.md](docs/COHERENT_WAVE.md): counted pair sums/differences,
-exact alternating geometry and a two-tick isotropic acoustic limit.
-It is not the built-in Boolean law or physical acceptance.
+## Coherent signal and a reproducible full Engine audit
+
+The explicit [coherent-wave candidate](docs/COHERENT_WAVE.md) uses the same
+48 counted channels and Engine, with central-pair sums carrying a signed
+wave and differences encoding an autonomous alternating geometry. Its fixed
+cubic tensor has an isotropic long-wavelength acoustic limit, speed 1/6,
+and a nonnegative conserved quadratic account on the exact differential
+sector. [WAVE_PRECISION.md](docs/WAVE_PRECISION.md) proves quadratic carry
+error and complete-state magnitude bounds in its invariant marker sector.
+Polynomial preparation amplitude suffices for approximate accuracy.
+
+```bash
+python -m universe24.system.wave_checks --out runs/wave-checks --size 8 --steps 3
+python -m universe24 verify --run runs/wave-checks/moving_signal
+```
+
+This audit seals four complete schema-3 inputs with one identical tensor
+and runs them through the ordinary executor, inverse, rewind and replay.
+It reports bond lengths and angles, energy, angular moments beyond second
+order, radius, phase/group dispersion and every run's integer widths.
+The L=8,H=3 moving run reaches 6 bits and conserves the reduced energy
+numerator 839,808. Its fourth angular moment is 266/865 at tick 3, so the
+sharp source still fails isotropy. Geometry affects the signal, while
+signal backreaction and a general metric coupling remain unresolved.
+
+The default `prepare-model` continues to use the proved Boolean capacity
+law. Each tensor's evidence and conservation domain are recorded separately.
+No additional installed model selector or evolution engine is introduced.
+The [file responsibility table](docs/COHERENT_WAVE.md#files-and-responsibilities)
+maps the compiler, preparation, audit, tests and explanatory documents.

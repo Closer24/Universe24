@@ -39,6 +39,11 @@ Do not restore an experiment menu or present separate laws as one universe.
     unfavorable counterexamples. A correction that vanishes on the whole
     Boolean sector cannot change its trajectories. Never equate exact
     2O covariance, diffusion, or a separate solver with optical isotropy.
+    For coherent signals, distinguish an acoustic-band refinement theorem
+    from sharp-source angular isotropy. Report phase and group velocity,
+    the domain of any conserved wave account, carry-induced approximation
+    error, and full-state bit growth. Preserve identical-bond/different-signal
+    and orientation-blind controls where they refute a general metric claim.
 12. Keep generated evidence in ignored runs/. Update README and current docs
     for model/interface changes; do not commit experiment archives or run outputs.
 

@@ -28,8 +28,10 @@ displacement geometry, not a general curved or Lorentzian metric.
 
 ## Fixed polynomial coupling candidate
 
-The previous floating-point moving-mesh experiment used an inverse Gram
-matrix and a two-exchange gradient/divergence. Arbitrary inverse metrics are
+An independent covariant reference calculation used an inverse Gram matrix
+and a two-exchange gradient/divergence. That reference is distinct from the
+earlier moving-mesh experiment with scalar bond-length weights.
+Arbitrary inverse metrics are
 rational functions of state; mixed derivatives can require two adjacent
 edges. They cannot simply be inserted into a single integer cubic monomial
 with one-edge support. Do not bypass Rule3 or add hidden stage state.
@@ -155,4 +157,10 @@ or moving-mesh solver is not evidence of isotropy of the built-in law.
 
 See [COHERENT_WAVE.md](COHERENT_WAVE.md) for a distinct replacement-law
 candidate with an exact coherent differential wave on a counted alternating
-geometry. Its positive results do not transfer to the Boolean tensor.
+geometry. It now includes positive reduced-wave energy, phase/group
+dispersion, a full four-bundle Engine audit and an arbitrary-amplitude carry
+bound. Its positive results do not transfer to the Boolean tensor.
+Within its special marker domain, changing marker direction can change
+decoded angles without changing the signal recurrence. Outside that domain,
+identical physical bonds can even yield different signals. These explicit
+controls prevent interpreting its scalar gate as a general Gram coupling.

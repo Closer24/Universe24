@@ -82,3 +82,29 @@ is mandatory evidence against an isotropy claim for this sector; exact 2O
 covariance and replay alone do not pass the physical gate. A new optical
 claim must establish directional propagation and refinement in the same
 law, not import a result from a separate wave solver.
+
+## Coherent-wave evidence through the same execution path
+
+The explicit replacement tensor in [COHERENT_WAVE.md](COHERENT_WAVE.md)
+uses signed pair sums and counted pair differences. It is submitted through
+ordinary generic schema-3 bundles. Every row has exhaustive ownership and
+purpose metadata, and every bundle receives the same 48-channel, locality,
+integer and exact 2O checks. `system.wave_checks` exercises four such inputs
+with one tensor through `run_bundle`, then reads their verified saved states.
+It does not register another built-in model or advance a reduced solver.
+
+The reduced-wave energy uses two saved odd samples, including the initial
+a bank when needed. Those samples are observer inputs and never influence
+execution. Its exact conservation claim specifies the matched-carry horizon.
+General integer amplitudes retain their carries and satisfy a quantitative
+approximation bound instead. [WAVE_PRECISION.md](WAVE_PRECISION.md) also
+bounds the complete state magnitude in the declared invariant marker sector.
+It includes the reference background and all three retained banks.
+
+The audit retains sharp-source anisotropy and absent signal backreaction.
+Its tensor and diagnostic-source hashes record the definitions used for
+each report. Ordinary `verify --run` checks the saved Engine execution;
+re-running `wave_checks` reproduces the composite diagnostics. The physical
+acceptance gate remains unresolved for this
+candidate. The built-in Boolean Q, its positivity proof and negative controls
+continue to apply to their original fixed tensor.
