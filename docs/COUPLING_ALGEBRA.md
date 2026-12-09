@@ -120,3 +120,9 @@ strict one-edge support and cubic degree bound. The fixed port permutations
 above remain logical routing labels, not measured angles. The new flux
 vanishes in the proved Boolean sector; it is not an inverse-Gram implementation
 or a proof of isotropic propagation.
+
+The [intrinsic metric control](EINSTEIN_COMPATIBILITY.md) differentiates a
+translation-invariant quartic potential to produce an integer cubic tensor
+with one-edge support and exact 2O covariance. The existing reciprocity
+checker audits all force coefficients; this does not imply stable time
+integration or the Einstein-Hilbert action.

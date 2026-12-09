@@ -164,3 +164,8 @@ Within its special marker domain, changing marker direction can change
 decoded angles without changing the signal recurrence. Outside that domain,
 identical physical bonds can even yield different signals. These explicit
 controls prevent interpreting its scalar gate as a general Gram coupling.
+
+For intrinsic geometry and the Einstein acceptance boundary, see
+[EINSTEIN_COMPATIBILITY.md](EINSTEIN_COMPATIBILITY.md). The new positive
+spatial co-metric is independent of displacement embedding; its reciprocal
+cubic interaction has severe instability and is not the supported law.

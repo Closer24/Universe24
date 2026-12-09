@@ -51,3 +51,9 @@ For structural changes run full unittest discovery and the independent scalar
 forward/replay smoke in README. Keep tests for the Engine, algebra, supported
 model and I/O contracts. Review the diff and installed package. Green CI never
 changes the physical acceptance gate by itself.
+
+For any Einstein claim, distinguish intrinsic curvature from an invertible
+coordinate displacement; require the same calibrated spacetime metric and
+full stress-energy tensor, Bianchi and constraint compatibility, stable
+reciprocal source evolution, and Einstein residual refinement. Retain the
+kinetic-source and bit-growth counterexamples in EINSTEIN_COMPATIBILITY.md.

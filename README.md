@@ -208,3 +208,13 @@ law. Each tensor's evidence and conservation domain are recorded separately.
 No additional installed model selector or evolution engine is introduced.
 The [file responsibility table](docs/COHERENT_WAVE.md#files-and-responsibilities)
 maps the compiler, preparation, audit, tests and explanatory documents.
+
+## Einstein compatibility and reciprocal intrinsic-metric control
+
+[Einstein compatibility](docs/EINSTEIN_COMPATIBILITY.md) derives the
+obstructions to a displacement-only metric and autonomous-marker
+backreaction. It records an explicitly reciprocal cubic intrinsic spatial
+metric candidate, full Engine source/feedback and growth tests, and an
+independent linearized Einstein/Bianchi diagnostic. Its catastrophic
+bit growth and missing kinetic stress reject physical acceptance. The
+supported Boolean law and its results are unchanged.
