@@ -166,3 +166,15 @@ integer polynomial extension, inactive on the current Boolean sector. Neither
 the passive Gram readout nor the transverse-sensitive interaction establishes
 a common physical metric, Maxwell light, or isotropy for the built-in law.
 The physical acceptance gate above remains unchanged.
+
+### Full Engine angular obstruction
+
+The symmetric 48-slot point source is a free-transport control in the
+proved sector. Under the geometry-sensitive extension that sector has
+identical complete trajectories. Its eight diagonal rays at steps 3 and 6
+have exact fourth angular moment A4=-4/15 in the candidate physical
+coordinates, whereas a uniform sphere has A4=0. This is a counterexample
+to optical isotropy for the current sector, not a no-go theorem for all
+six-neighbor laws. The occupancy weight is not calibrated optical energy.
+The analytic proof and full Engine test are specified in
+[GEOMETRY.md](GEOMETRY.md). No physical acceptance criteria have been relaxed.

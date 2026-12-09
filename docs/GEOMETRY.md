@@ -92,3 +92,63 @@ Background for the geometry-aware gradient and dispersion limitation:
 - Thampi et al., [Isotropic discrete Laplacian operators from lattice hydrodynamics](https://arxiv.org/abs/1202.3299).
 
 These are numerical comparison methods, not derivations of Universe24 physics.
+
+## Full Engine obstruction: preserving the whole Boolean map
+
+The exact correction above is zero for every Boolean b field. On the proved
+sector it therefore gives the same u, quotient, carry and next a,b as the
+built-in tensor. The sector is invariant. Induction on the number of Engine
+steps gives identical complete trajectories for every Boolean preparation;
+bijectivity gives identical rewind in this sector. This is not merely a
+failure to tune coefficients. Any correction vanishing on the whole sector
+has the same obstruction.
+
+For the symmetric point source (all 48 occupied at one node, no halo), the
+gate remains inactive by central-pair symmetry. A single carrier advances
+through three orthogonal logical steps, with three-step displacement
+R_g(1,1,1). At step 3m, before periodic wrapping, the 48 carriers occupy
+exactly the eight corners (±m,±m,±m), six per corner. At step 1 they occupy
+the six axial neighbors, eight each. The candidate displacement p at the
+source is zero by cubic symmetry; at each corner the threefold rotation
+fixing that corner forces p to be parallel to its radial direction. In
+the Boolean sector each component of p lies in [-8,8], so S=48 ensures
+no reversal of a nonzero axial or diagonal ray in this test. The
+dynamic embedding cannot turn those eight rays into a sphere.
+
+For each nonzero physical ray D and occupation weight q, define the exact
+fourth-order angular diagnostic
+
+    A4 = sum_i q_i*(D_ix^4+D_iy^4+D_iz^4)/|D_i|^4 / sum_i q_i - 3/5.
+
+The uniform sphere has A4=0; equal axial rays have A4=2/5 and equal body
+diagonal rays have A4=-4/15. Thus the second moment can be isotropic while
+the fourth moment is not. The following are analytic expectations encoded
+in the full Engine regression, not a measurement of electromagnetic energy:
+
+| Step | Occupied sites | A4 in candidate physical coordinates |
+| --- | --- | --- |
+| 1 | 6 | 2/5 |
+| 3 | 8 | -4/15 |
+| 6 | 8 | -4/15 |
+
+Run:
+
+    python -m unittest universe24.tests.test_isotropy_engine -v
+
+The test evolves both complete 48-channel tensors using Engine.step on a
+7^3 periodic cube from the same explicit seed, with carries 5, checks
+exact state equality at every step, verifies angular moments using rational
+arithmetic and the state-derived embedding, checks conserved Q=48 and
+bounded a,b (two bits), and rewinds all three banks. No observer feeds the
+evolution. The correction's failure is a regression result to retain, not
+a successful isotropy acceptance test.
+
+To make the light propagation genuinely different, the model must either
+derive a physically distinct invariant wave sector of the same fixed
+tensor (and demonstrate nondegenerate, stable, reciprocal metric coupling
+there), or explicitly replace the Boolean evolution map with a new law
+and reprove the affected conservation and sector claims. Merely preserving
+the full current map while relabeling its rays cannot work. No extra
+channels, hidden geometry, or relaxation of the fixed-six arithmetic is
+authorized by this result. A smooth scalar wave under a separate tensor
+or moving-mesh solver is not evidence of isotropy of the built-in law.

@@ -170,3 +170,10 @@ The six-port cube is a logical address graph, not a measured spatial metric.
 shared bond lengths and angles and an explicit cubic geometry-sensitive research
 coupling. It preserves the original Boolean sector and does not establish optical
 isotropy. The default law, 48-channel budget and exact Engine remain unchanged.
+
+The full Engine counterexample is reproducible with
+`python -m unittest universe24.tests.test_isotropy_engine -v`.
+A symmetric point source retains six axial rays at step one and eight
+diagonal rays at steps three and six, even in the candidate dynamic embedding.
+See the exact fourth-order angular diagnostic in [GEOMETRY.md](docs/GEOMETRY.md).
+The original optical acceptance gate remains blocked.

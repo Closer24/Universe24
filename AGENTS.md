@@ -27,7 +27,19 @@ Do not restore an experiment menu or present separate laws as one universe.
    Preserve scalar occupation and exact node continuity; distinguish local
    capacity feedback from global balancing, CPU work and Einstein gravity.
    Retain the symmetric free-transport control and unfavorable comparisons.
-10. Keep generated evidence in ignored runs/. Update README and current docs
+10. Distinguish logical six-port adjacency from physical geometry. Physical bond
+    lengths and angles may depend on counted state; the two endpoints must
+    agree on a shared bond. No extra coordinate, metric, clock or link
+    memory, hidden stage, or floating-point evolution. A passive geometry
+    readout is not a physical metric or evidence of backreaction.
+11. An optical isotropy claim requires the same complete Engine and fixed
+    tensor, point-source angular moments beyond second order, directional
+    speed and radial scaling under refinement, frozen-geometry and
+    length-only controls, exact replay, and reported bit growth. Preserve
+    unfavorable counterexamples. A correction that vanishes on the whole
+    Boolean sector cannot change its trajectories. Never equate exact
+    2O covariance, diffusion, or a separate solver with optical isotropy.
+12. Keep generated evidence in ignored runs/. Update README and current docs
     for model/interface changes; do not commit experiment archives or run outputs.
 
 For structural changes run full unittest discovery and the independent scalar

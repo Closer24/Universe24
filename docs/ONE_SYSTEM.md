@@ -69,3 +69,16 @@ tracked outputs are absent from the current tree; the README pins their Git
 history. Engine tests and the independent scalar oracle remain active. Run
 full unittest discovery and `python -m universe24.system.checks` after
 structural changes, and review the final diff before publishing.
+
+## Logical topology and physical geometry
+
+The six ports are logical reciprocal adjacencies, not calibrated physical
+angles or lengths. The candidate embedding in [GEOMETRY.md](GEOMETRY.md)
+derives bond vectors and Gram data from counted state with no new bank.
+Only a fixed admitted integer tensor may couple geometry back into the
+same Engine. The candidate correction leaves the entire Boolean map
+unchanged. The full Engine angular-moment counterexample in that document
+is mandatory evidence against an isotropy claim for this sector; exact 2O
+covariance and replay alone do not pass the physical gate. A new optical
+claim must establish directional propagation and refinement in the same
+law, not import a result from a separate wave solver.
