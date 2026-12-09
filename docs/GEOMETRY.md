@@ -152,3 +152,7 @@ the full current map while relabeling its rays cannot work. No extra
 channels, hidden geometry, or relaxation of the fixed-six arithmetic is
 authorized by this result. A smooth scalar wave under a separate tensor
 or moving-mesh solver is not evidence of isotropy of the built-in law.
+
+See [COHERENT_WAVE.md](COHERENT_WAVE.md) for a distinct replacement-law
+candidate with an exact coherent differential wave on a counted alternating
+geometry. Its positive results do not transfer to the Boolean tensor.

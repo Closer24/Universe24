@@ -177,3 +177,8 @@ A symmetric point source retains six axial rays at step one and eight
 diagonal rays at steps three and six, even in the candidate dynamic embedding.
 See the exact fourth-order angular diagnostic in [GEOMETRY.md](docs/GEOMETRY.md).
 The original optical acceptance gate remains blocked.
+
+A contract-limited coherent signal replacement candidate is described in
+[COHERENT_WAVE.md](docs/COHERENT_WAVE.md): counted pair sums/differences,
+exact alternating geometry and a two-tick isotropic acoustic limit.
+It is not the built-in Boolean law or physical acceptance.

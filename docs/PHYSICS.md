@@ -178,3 +178,9 @@ to optical isotropy for the current sector, not a no-go theorem for all
 six-neighbor laws. The occupancy weight is not calibrated optical energy.
 The analytic proof and full Engine test are specified in
 [GEOMETRY.md](GEOMETRY.md). No physical acceptance criteria have been relaxed.
+
+The [coherent-wave replacement candidate](COHERENT_WAVE.md) demonstrates
+an analytic long-wavelength scalar dispersion limit on a special alternating
+geometry, using a different fixed tensor with the same Engine. It does not
+preserve the Boolean occupation map, provide Maxwell light or backreaction,
+or change the supported law's acceptance gate.
